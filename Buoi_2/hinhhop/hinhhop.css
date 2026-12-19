@@ -1,0 +1,25 @@
+.container {
+  display: flex;
+  gap: 16px;
+  justify-content: space-between;
+}
+.xanh {
+  background-color: blue;
+  width: 300px;
+  height: 300px;
+}
+.vang {
+  background-color: yellow;
+  width: 300px;
+  height: 300px;
+}
+.do {
+  background-color: red;
+  width: 300px;
+  height: 300px;
+}
+.tim {
+  background-color: purple;
+  width: 300px;
+  height: 300px;
+}
