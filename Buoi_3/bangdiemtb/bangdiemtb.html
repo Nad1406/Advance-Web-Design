@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bảng điểm của em</title>
+    <style>
+        body {
+            background: #fff;
+            color: #ff69b4;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        table {
+            border: 2px solid #ff69b4;
+            padding: 15px;
+            background: #fff;
+        }
+        td { padding: 6px 10px; }
+        input[type="text"], select {
+            width: 180px;
+            padding: 5px;
+            background: #fff;
+            color: #111;
+            border: 1px solid #ff69b4;
+        }
+        input[type="button"] {
+            padding: 5px 15px;
+            background: #ff69b4;
+            color: #111;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+        }
+        #display { font-weight: bold; margin: 6px 0; }
+    </style>
+</head>
+<body>
+    <h2>BANG DIEM CUA EM</h2>
+
+    <table>
+        <tr>
+            <td>Semester 1:</td>
+            <td><input type="text" id="text_1"></td>
+        </tr>
+        <tr>
+            <td>Semester 2:</td>
+            <td><input type="text" id="text_2"></td>
+        </tr>
+        <tr>
+            <td>Year:</td>
+            <td>
+                <select id="select">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                </select>
+            </td>
+        </tr>
+        <tr>
+            <td>Summarise:</td>
+            <td><input type="text" id="result" disabled></td>
+        </tr>
+        <tr>
+            <td colspan="2"><p id="display"></p></td>
+        </tr>
+        <tr>
+            <td></td>
+            <td>
+                <input type="button" id="ok" value="OK" onclick="myFunction1()">
+                <input type="button" id="cancel" value="Cancel" onclick="myFunction2()">
+            </td>
+        </tr>
+    </table>
+
+    <script src="bangdiemtb.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f6fa;
+    color: #333;
+    padding: 40px 16px;
+}
+
+.section {
+    max-width: 720px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 2px solid #303996;
+    padding: 28px 48px 40px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 36px;
+    font-weight: 500;
+    color: #222;
+    margin-bottom: 28px;
+}
+
+#frm {
+    margin-bottom: 16px;
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    width: 190px;
+    font-size: 15px;
+    color: #555;
+    flex-shrink: 0;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 10px 12px;
+    font-size: 15px;
+    border: 1px solid #dcdcdc;
+    border-radius: 3px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.form-group input:focus {
+    border-color: #2f3542;
+}
+
+.form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn {
+    padding: 10px 20px;
+    font-size: 15px;
+    border-radius: 4px;
+    cursor: pointer;
+    border: 2px solid transparent;
+    transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn-add {
+    background-color: #2f3542;
+    color: #ffffff;
+    border-color: #57606f;
+}
+
+.btn-add:hover {
+    background-color: #1e222b;
+}
+
+.btn-cancel {
+    background-color: #e4e6eb;
+    color: #333;
+}
+
+.btn-cancel:hover {
+    background-color: #d3d6dc;
+}
+
+#tb {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+
+#thead tr {
+    background-color: #2f3542;
+    color: #ffffff;
+}
+
+#tb th,
+#tb td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 15px;
+}
+
+#tb th {
+    font-weight: 600;
+}
+
+#tbody tr {
+    border-bottom: 1px solid #ececec;
+}
+
+#tbody tr:last-child {
+    border-bottom: none;
+}
+
+#row-total td {
+    font-weight: 500;
+    color: #444;
+    padding-top: 16px;
+}
+
+#row-total {
+    border-top: 1px solid #e0e0e0;
+}
+
+@media (max-width: 600px) {
+    .section {
+        padding: 20px 18px 28px;
+    }
+
+    .form-group {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 6px;
+    }
+
+    .form-group label {
+        width: auto;
+    }
+
+    #tb th,
+    #tb td {
+        padding: 10px 8px;
+        font-size: 14px;
+    }
+}
