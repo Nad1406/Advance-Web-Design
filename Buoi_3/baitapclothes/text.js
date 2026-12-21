@@ -15,7 +15,8 @@ function add() {
     var sub = qty * price;
 
     var tbody = document.getElementById("tbody");
-    var totalRow = document.getElementById("row-total");
+    var totalEl = document.getElementById("total");
+    var totalRow = totalEl.parentElement;
 
     var tr = document.createElement("tr");
     var values = [id, pname, qty, price, sub];
@@ -27,7 +28,6 @@ function add() {
 
     tbody.insertBefore(tr, totalRow);
 
-    var totalEl = document.getElementById("total");
     var currentTotal = parseFloat(totalEl.textContent) || 0;
     totalEl.textContent = currentTotal + sub;
 
