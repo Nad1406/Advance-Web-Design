@@ -1,30 +1,48 @@
-let id = 0;
+var id = 0;
 
 function add() {
-    const frm = document.getElementById("frm");
-    const pname = frm.pname.value.trim();
-    const qty = parseInt(frm.qty.value, 10);
-    const price = parseFloat(frm.pri.value);
+  var pname = frm.pname.value.trim();
+  var qty = frm.qty.value.trim();
+  var price = frm.pri.value.trim();
 
-    if (!pname || !(qty > 0) || !(price >= 0)) {
-        alert("Vui lòng nhập tên sản phẩm, số lượng (> 0) và giá (>= 0).");
-        return;
-    }
+  if (
+    pname === "" ||
+    qty === "" ||
+    price === "" ||
+    isNaN(qty) ||
+    isNaN(price)
+  ) {
+    alert("Vui long nhap day du ten, so luong va gia hop le");
+    return;
+  }
 
-    const sub = qty * price;
-    const totalEl = document.getElementById("total");
-    const row = document.getElementById("tbody").insertRow(totalEl.parentElement.sectionRowIndex);
+  id++;
+  var sub = qty * price;
+  var row = "<tr>";
+  row += "<td>" + id + "</td>";
+  row += "<td>" + pname + "</td>";
+  row += "<td>" + qty + "</td>";
+  row += "<td>" + price + "</td>";
+  row += "<td>" + sub + "</td>";
+  row += "</tr>";
 
-    [++id, pname, qty, price, sub].forEach((val) => {
-        row.insertCell().textContent = val;
-    });
+  var total = document.getElementById("total").innerHTML;
+  total = parseInt(total) + parseInt(sub);
 
-    totalEl.textContent = (Number(totalEl.textContent) || 0) + sub;
-    cancel();
+  var row_total = "<tr>";
+  row_total += "<td>Total</td>";
+  row_total += "<td></td>";
+  row_total += "<td></td>";
+  row_total += "<td></td>";
+  row_total += "<td id='total'>" + total + "</td>";
+  row_total += "</tr>";
+
+  document.getElementById("thead").innerHTML += row;
+  document.getElementById("tbody").innerHTML = row_total;
 }
 
 function cancel() {
-    const frm = document.getElementById("frm");
-    frm.reset();
-    frm.pname.focus();
+  frm.pname.value = "";
+  frm.qty.value = "";
+  frm.pri.value = "";
 }
