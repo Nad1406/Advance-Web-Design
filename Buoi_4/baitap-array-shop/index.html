@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Shop PRX</title>
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    />
+    <style>
+      body {
+        margin: 0;
+      }
+
+      .header {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 48px;
+        padding: 15px 40px;
+      }
+
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #be185d;
+      }
+
+      .logo img {
+        width: 45px;
+        height: 45px;
+        object-fit: cover;
+        border-radius: 6px;
+      }
+
+      .menu {
+        display: flex;
+        gap: 25px;
+      }
+
+      .menu a {
+        color: #ec4899;
+        text-decoration: none;
+        font-size: 17px;
+      }
+
+      .menu a:hover,
+      .menu .active {
+        color: #be185d;
+        font-weight: bold;
+        text-decoration: underline;
+      }
+
+      .title {
+        text-align: center;
+        color: #db2777;
+        margin-top: 30px;
+        margin-bottom: 25px;
+      }
+
+      .card {
+        height: 100%;
+      }
+
+      .card-img-top {
+        height: 300px;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      del {
+        color: gray;
+        margin-left: 15px;
+      }
+
+      .btn-pink {
+        background-color: #ec4899;
+        color: #fff;
+      }
+
+      .btn-pink:hover {
+        background-color: #db2777;
+        color: #fff;
+      }
+    </style>
+  </head>
+  <body onload="listProducts()">
+    <div class="header">
+      <div class="logo">
+        <img src="images/logo.jpg" alt="Logo" />
+        <span>Shop PRX</span>
+      </div>
+
+      <div class="menu">
+        <a href="#" class="active">Trang chủ</a>
+        <a href="#nam">Thời Trang Nam</a>
+        <a href="#nu">Thời Trang Nữ</a>
+        <a href="#">Tin Tức</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2 class="title" id="nu">THỜI TRANG NỮ</h2>
+      <div class="row" id="women"></div>
+
+      <h2 class="title" id="nam">THỜI TRANG NAM</h2>
+      <div class="row" id="men"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
